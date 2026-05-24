@@ -6,4 +6,4 @@ def test_app_imports() -> None:
     from app.main import app
 
     assert app is not None
-    assert app.title == "test1"
+    assert app.title == "51830py"
